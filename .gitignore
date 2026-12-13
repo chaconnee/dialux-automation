@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# DIALux / CAD / local project outputs
+*.evo
+*.dwg
+*.dxf
+*.ies
+*.uld
+*.ifc
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.log
+*.tmp
+acad.err
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,107 @@
+{
+  "project_name": "Sample Workshop Lighting",
+  "site_name": "Industrial Park",
+  "building_name": "Building A",
+  "storey_name": "Level 1",
+  "height": 4.5,
+  "wall_thickness": 0.24,
+  "styles": {
+    "floor": [0.78, 0.78, 0.76],
+    "wall": [0.90, 0.90, 0.88],
+    "opening": [0.65, 0.75, 0.82],
+    "steel": [0.45, 0.48, 0.52],
+    "furniture": [0.55, 0.58, 0.62]
+  },
+  "rooms": [
+    {
+      "name": "Assembly Bay",
+      "description": "General assembly area (workplane 0.80 m)",
+      "polygon": [
+        [0.0, 0.0],
+        [12.0, 0.0],
+        [12.0, 8.0],
+        [0.0, 8.0]
+      ],
+      "height": 4.5
+    }
+  ],
+  "walls": [
+    {
+      "name": "South Wall",
+      "start": [0.0, 0.0],
+      "end": [12.0, 0.0],
+      "openings": [
+        {
+          "type": "door",
+          "name": "Main Door",
+          "offset": 1.5,
+          "width": 1.8,
+          "height": 2.4,
+          "sill": 0.0
+        },
+        {
+          "type": "window",
+          "name": "South Window",
+          "offset": 5.5,
+          "width": 3.0,
+          "height": 1.5,
+          "sill": 1.2
+        }
+      ]
+    },
+    {
+      "name": "East Wall",
+      "start": [12.0, 0.0],
+      "end": [12.0, 8.0]
+    },
+    {
+      "name": "North Wall",
+      "start": [12.0, 8.0],
+      "end": [0.0, 8.0]
+    },
+    {
+      "name": "West Wall",
+      "start": [0.0, 8.0],
+      "end": [0.0, 0.0]
+    }
+  ],
+  "columns": [
+    {
+      "name": "Col_1",
+      "center": [6.0, 0.2],
+      "width": 0.35,
+      "depth": 0.35,
+      "height": 4.5
+    },
+    {
+      "name": "Col_2",
+      "center": [6.0, 7.8],
+      "width": 0.35,
+      "depth": 0.35,
+      "height": 4.5
+    }
+  ],
+  "furnishings": [
+    {
+      "name": "Workbench_Low",
+      "parts": [
+        {
+          "origin": [4.0, 3.0, 0.0],
+          "width": 2.4,
+          "depth": 1.0,
+          "height": 0.75
+        }
+      ]
+    },
+    {
+      "name": "OpenRack_Sample",
+      "parts": [
+        { "origin": [9.5, 6.0, 0.0], "width": 0.06, "depth": 0.06, "height": 2.2 },
+        { "origin": [11.0, 6.0, 0.0], "width": 0.06, "depth": 0.06, "height": 2.2 },
+        { "origin": [9.5, 6.8, 0.0], "width": 0.06, "depth": 0.06, "height": 2.2 },
+        { "origin": [11.0, 6.8, 0.0], "width": 0.06, "depth": 0.06, "height": 2.2 },
+        { "origin": [10.25, 6.4, 1.2], "width": 1.5, "depth": 0.8, "height": 0.04 }
+      ]
+    }
+  ]
+}

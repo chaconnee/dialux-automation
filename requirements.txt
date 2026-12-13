@@ -1,0 +1,12 @@
+# Core CAD & geometry
+ezdxf>=1.0.0
+
+# Windows desktop & DIALux UI automation
+psutil>=5.9.0
+pillow>=10.0.0
+mss>=9.0.0
+pyautogui>=0.9.54
+pyperclip>=1.8.2
+pywinauto>=0.6.8; sys_platform == "win32"
+pywin32>=306; sys_platform == "win32"
+uiautomation>=2.0.18; sys_platform == "win32"
